@@ -41,13 +41,15 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:8px}
 .hero .actions{display:flex;flex-wrap:wrap;gap:12px}
 .hero .rating{display:inline-flex;gap:8px;align-items:center;margin-bottom:18px;font-weight:700;background:rgba(0,0,0,.35);padding:6px 12px;border-radius:30px;font-size:.92rem}
 .stars{color:#f5b301;letter-spacing:1px}
+.stars .off{opacity:.25}
 /* servicos */
 .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .service{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
 .service h3{font-size:1.1rem;margin-bottom:4px}
 .service span{color:var(--muted);font-size:.92rem}
-.tags{display:flex;flex-wrap:wrap;gap:10px}
-.tag{border:1.5px solid var(--accent);color:var(--text);padding:9px 18px;border-radius:40px;font-weight:600}
+a.service{display:block;text-decoration:none;transition:border-color .15s,transform .15s}
+a.service:hover{border-color:var(--accent);transform:translateY(-2px)}
+a.service span{color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 /* galeria */
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .gallery img{width:100%;height:280px;object-fit:cover;border-radius:var(--radius)}
@@ -95,7 +97,7 @@ footer.site{padding:26px 0 90px;font-size:.85rem;color:var(--muted);text-align:c
   .review{flex:0 0 85%;scroll-snap-align:center}
   .swipe{display:block}
 }
-:root{--head-font:'Archivo Black',Arial Black,sans-serif;--body-font:'Inter',Arial,sans-serif;--bg:#0c0c0c;--text:#fff;--muted:#a3a3a3;--accent:#ff3d2e;--cta:#ff3d2e;--cta-text:#fff;--card:#161616;--line:#262626;--bar:rgba(12,12,12,.85);--radius:14px;--band:#ff3d2e;--band-text:#fff;--hero-overlay:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.45) 70%);--map-filter:grayscale(1) invert(.9) contrast(.9)}
+:root{--head-font:'Archivo Black',Arial Black,sans-serif;--body-font:'Inter',Arial,sans-serif;--bg:#0c0c0c;--text:#fff;--muted:#a3a3a3;--accent:#ff3d2e;--cta:#ff3d2e;--cta-text:#fff;--card:#161616;--line:#262626;--bar:rgba(12,12,12,.85);--radius:14px;--band:#ff3d2e;--band-text:#fff;--hero-overlay:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.45) 70%);--map-filter:none}
 .alt{background:#111}
 .hero h1{text-transform:uppercase;letter-spacing:-.01em}
 .btn{border-radius:40px}
@@ -121,12 +123,10 @@ footer.site{padding:26px 0 90px;font-size:.85rem;color:var(--muted);text-align:c
 </div></section>
 
 <section id="servicos"><div class="wrap">
-  <span class="kicker">Especialidades</span>
+  <span class="kicker">Serviços</span>
   <h2>O que a gente faz</h2>
   <p class="lead">Valores e horários disponíveis direto pelo WhatsApp.</p>
-  
-  <div class="tags"><span class="tag">Degradê</span><span class="tag">Corte social</span><span class="tag">Navalhado</span><span class="tag">Barba</span><span class="tag">Sobrancelha</span></div>
-  
+  <div class="services"><a class="service" href="https://wa.me/5511930276295?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Toledos%20Barber%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20referentes%20aos%20valores%20dos%20servi%C3%A7os." target="_blank" rel="noopener"><h3>Degradê</h3><span>Consulte o valor ›</span></a><a class="service" href="https://wa.me/5511930276295?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Toledos%20Barber%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20referentes%20aos%20valores%20dos%20servi%C3%A7os." target="_blank" rel="noopener"><h3>Corte social</h3><span>Consulte o valor ›</span></a><a class="service" href="https://wa.me/5511930276295?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Toledos%20Barber%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20referentes%20aos%20valores%20dos%20servi%C3%A7os." target="_blank" rel="noopener"><h3>Navalhado</h3><span>Consulte o valor ›</span></a><a class="service" href="https://wa.me/5511930276295?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Toledos%20Barber%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20referentes%20aos%20valores%20dos%20servi%C3%A7os." target="_blank" rel="noopener"><h3>Barba</h3><span>Consulte o valor ›</span></a><a class="service" href="https://wa.me/5511930276295?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Toledos%20Barber%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20referentes%20aos%20valores%20dos%20servi%C3%A7os." target="_blank" rel="noopener"><h3>Sobrancelha</h3><span>Consulte o valor ›</span></a></div>
 </div></section>
 
 
